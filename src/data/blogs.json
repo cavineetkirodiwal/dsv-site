@@ -1,0 +1,30 @@
+[
+  {
+    "id": 4,
+    "title": "My New SEO Strategy",
+    "desc": "This is a test of the new blog system.",
+    "tag": "Marketing",
+    "date": "Mar 28, 2026"
+  },
+  {
+    "id": 1,
+    "title": "5 Simple SEO Tips for Small Business Owners",
+    "desc": "Start ranking on Google with these easy-to-follow steps. No technical skills required.",
+    "date": "Mar 20, 2026",
+    "tag": "SEO Tips"
+  },
+  {
+    "id": 2,
+    "title": "How Google Ranking Actually Works",
+    "desc": "An easy-to-understand guide on how Google decides which websites to show first.",
+    "date": "Mar 15, 2026",
+    "tag": "Google Ranking"
+  },
+  {
+    "id": 3,
+    "title": "Why Your Website Speed Matters More Than You Think",
+    "desc": "Slow websites lose customers. Learn how to speed up your site and rank higher.",
+    "date": "Mar 10, 2026",
+    "tag": "Website Improvement"
+  }
+]

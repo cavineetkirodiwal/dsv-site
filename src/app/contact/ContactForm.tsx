@@ -7,6 +7,7 @@ export default function ContactForm() {
   const [formData, setFormData] = useState({
     name: "",
     email: "",
+    phone: "",
     message: ""
   });
   const [loading, setLoading] = useState(false);
@@ -31,7 +32,7 @@ export default function ContactForm() {
       if (supabaseError) throw supabaseError;
 
       setSuccess(true);
-      setFormData({ name: "", email: "", message: "" });
+      setFormData({ name: "", email: "", phone: "", message: "" });
     } catch (err: any) {
       console.error(err);
       setError("Something went wrong. Please try again or contact us via WhatsApp.");
@@ -76,6 +77,19 @@ export default function ContactForm() {
           placeholder="rahul@example.com"
           required
           value={formData.email}
+          onChange={handleChange}
+          style={{ padding: "0.8rem", borderRadius: "8px", border: "1px solid rgba(0,0,0,0.1)", fontSize: "1rem" }}
+        />
+      </div>
+
+      <div style={{ display: "flex", flexDirection: "column", gap: "0.5rem" }}>
+        <label htmlFor="phone" style={{ fontWeight: "600", fontSize: "0.9rem" }}>Phone Number</label>
+        <input
+          id="phone"
+          name="phone"
+          type="tel"
+          placeholder="+91 00000 00000"
+          value={formData.phone}
           onChange={handleChange}
           style={{ padding: "0.8rem", borderRadius: "8px", border: "1px solid rgba(0,0,0,0.1)", fontSize: "1rem" }}
         />
